@@ -5,7 +5,12 @@
       "WebFetch(domain:google.github.io)",
       "WebFetch(domain:github.com)",
       "WebFetch(domain:medium.com)",
-      "WebFetch(domain:www.decisioncrafters.com)"
+      "WebFetch(domain:www.decisioncrafters.com)",
+      "Bash(go mod init github.com/incident-triage/incident_triage)",
+      "Bash(go get google.golang.org/adk@latest google.golang.org/genai@latest github.com/lib/pq@latest 2>&1)",
+      "Bash(go build ./... 2>&1)",
+      "Bash(go mod tidy 2>&1)",
+      "Bash(go vet ./... 2>&1)"
     ]
   }
 }
