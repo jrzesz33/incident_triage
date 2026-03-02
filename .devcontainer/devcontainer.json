@@ -7,7 +7,10 @@
 	"features": {
 		"ghcr.io/devcontainers-extra/features/claude-code:1": {},
 		"ghcr.io/devcontainers/features/github-cli:1": {},
-        "ghcr.io/devcontainers/features/node:1": {}
+        "ghcr.io/devcontainers/features/node:1": {},
+		"ghcr.io/devcontainers/features/docker-in-docker:2": {
+			"moby": "false"
+		}
 	}
 
 	// Features to add to the dev container. More info: https://containers.dev/features.

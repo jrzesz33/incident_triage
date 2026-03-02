@@ -63,8 +63,10 @@ func Load() (*Config, error) {
 
 // DSN returns a PostgreSQL connection string.
 func (c *Config) DSN() string {
-	return fmt.Sprintf("host=%s port=%s dbname=%s user=%s password=%s sslmode=disable",
+	strOut := fmt.Sprintf("host=%s port=%s dbname=%s user=%s password=%s sslmode=disable",
 		c.DBHost, c.DBPort, c.DBName, c.DBUser, c.DBPassword)
+	fmt.Println(strOut)
+	return strOut
 }
 
 func getEnvOrDefault(key, def string) string {

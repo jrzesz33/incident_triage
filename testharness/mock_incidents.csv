@@ -1,5 +1,3 @@
 number,short_description,opened_at,assignment_group,source
 INC10001,CPU utilization on app-prod-01 has exceeded 90% threshold for 15 minutes,2026-02-01 01:12:44,Unix Systems Engineering,Netcool
 INC10002,Memory usage critical on db-prod-03 - 94% utilized (30.2GB of 32GB),2026-02-01 04:37:21,Database Administration,Netcool
-INC10003,Disk usage on /var/log filesystem on log-prod-02 at 87% capacity,2026-02-01 07:55:09,Unix Systems Engineering,Netcool
-INC10004,High CPU alert: web-prod-05 sustained at 95% for 20 minutes,2026-02-02 00:22:33,Windows Server Team,Netcool

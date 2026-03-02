@@ -36,6 +36,7 @@ Non-threshold tickets (e.g. HTTP errors, SSL expiry, DNS failures) are discarded
 
 - Go 1.24.4+
 - PostgreSQL
+    - docker run --name incident_triage -e POSTGRES_PASSWORD=your_db_password -p 5432:5432 -d postgres:16-alpine
 - Google AI Studio API key (`GOOGLE_API_KEY`) **or** GCP project with Vertex AI enabled
 
 ## Getting Started
